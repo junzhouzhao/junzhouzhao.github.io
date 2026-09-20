@@ -31,7 +31,7 @@
   #+END_EXPORT
 
 - *[EMNLP'26]* Jinzi Zou, Bolin Wang, Shuo Zhang, Nuo Xu, and Junzhou Zhao*. FloCA: Towards Faithful and Logically
-  Consistent Flowchart Reasoning. EMNLP 2026. [[[https://arxiv.org/abs/2602.14035][arXiv]]] ~大模型安全~ ~模型推理~ ~智能体安全~ ~大模型~
+  Consistent Flowchart Reasoning. EMNLP 2026. [[[https://arxiv.org/abs/2602.14035][arXiv]]] ~模型推理~ ~智能体安全~ ~智能运维~ ~故障诊断~
   #+BEGIN_EXPORT html
   <details>
   <summary>[abstract]</summary>
@@ -162,8 +162,8 @@
 
 - *[ICSE'25]* Tao Duan, Runqing Chen, Pinghui Wang, Junzhou Zhao*, Jiongzhou Liu, Shujie Han, Yi Liu, and Fan Xu.
   BSODiag: A Global Diagnosis Framework for Batch Servers Outage in Large-scale Cloud Infrastructure Systems. In
-  /Proceedings of the 47th IEEE/ACM International Conference on Software Engineering (ICSE)/, 2025. ~智能运维~ ~故障检
-  测~ ~根因定位~ ~异常检测~ [[[https://arxiv.org/abs/2502.15728][arXiv]]][[[file:assets/BSODiag_ICSE25_Slides.pdf][slides]]]
+  /Proceedings of the 47th IEEE/ACM International Conference on Software Engineering (ICSE)/, 2025. ~智能运维~
+  ~故障诊断~ ~根因定位~ ~异常检测~ [[[https://arxiv.org/abs/2502.15728][arXiv]]][[[file:assets/BSODiag_ICSE25_Slides.pdf][slides]]]
   #+BEGIN_EXPORT html
   <details>
   <summary>[abstract]</summary>
